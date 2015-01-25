@@ -1,4 +1,4 @@
-Objectives of this EchoExplorer:
+Objectives of EchoExplorer:
 
 - Teaching people how to echolocate
 - Basic tutorial echos: wall present, distances, corners, stairs, outdoors, passage width

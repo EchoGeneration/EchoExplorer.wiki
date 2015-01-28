@@ -1,4 +1,4 @@
-# Basic Application
+# Basic Features
 
 ## Tutorials
 

@@ -16,3 +16,17 @@
 
 ## Basic Layout
 ![Tutorials Story Board](https://github.com/EchoGeneration/ProjectDocuments/blob/master/tutorials.jpg)
+9. Play Echo Button
+10. Swipe left to advance to next step (phase of tutorial), right for previous
+11. Repeat Directions Button
+12. The sequence will be T1 -> s1 -> s2 -> ... -> E -> T2 -> s1 -> ...
+    (Maybe not evaluation directly after tutorial)
+
+# Evaluations
+1. Follows the tutorials (e.g. same topics)
+
+## Basic Layout
+2. Set of choices buttons
+3. Repeat Sound Button (maybe)
+4. Advance automatic
+5. Randomize tests so that people cannot train to the ordering

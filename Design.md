@@ -30,3 +30,10 @@
 3. Repeat Sound Button (maybe)
 4. Advance automatic
 5. Randomize tests so that people cannot train to the ordering
+
+# Utilities
+1. Audio Manager (more robust)
+2. Swipe detection
+3. Database manager/interface (handle queries)
+4. Echo Generate (for dynamic echo generation)
+5. Speech Recognition?

@@ -13,3 +13,16 @@ Timeline:
 - Data collection
 - Build game world (2wk)
 - Build basic level (2wk)
+
+Division of Labor:
+- Designs (Spencer)
+- Home page (Spencer)
+- Tutorials menu (Spencer)
+- Tutorials page (Brandon)
+- Eval page (Brandon)
+- Audio manager (Spencer)
+- Swipe detection (Spencer)
+- Database manager (Brandon)
+- Database config (Brandon)
+- Creating tutorials (record directions, generate echos, enter into database) (Spencer & Brandon +)
+- Creating evaluations (record directions, generate echos, enter into database) (Spencer & Brandon +)

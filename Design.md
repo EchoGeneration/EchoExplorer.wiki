@@ -37,3 +37,4 @@
 3. Database manager/interface (handle queries)
 4. Echo Generate (for dynamic echo generation)
 5. Speech Recognition?
+6. Network Manager/Data Collection (For high scores + communicating statistics back to the project)

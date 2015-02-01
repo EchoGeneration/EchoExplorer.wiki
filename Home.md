@@ -9,6 +9,7 @@ Timeline:
 - Design (game play) (1wk)
 - Generate audio files (1wk)
 - Build framework for app (2wk)
-- Build game world (2wk)
 - Build tutorials (2wk)
+- Data collection
+- Build game world (2wk)
 - Build basic level (2wk)

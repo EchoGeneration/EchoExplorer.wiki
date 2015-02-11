@@ -3,7 +3,7 @@
 ## Lessons
 
 ### Basics
-1. Right and left sound
+1. Right and left sound, >5%
 2. Click in middle, echo to right or left
 3. 2nd echo coming from right or left, click and 1st echo from center
 

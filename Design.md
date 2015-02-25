@@ -3,6 +3,7 @@
 ## Lessons
 
 ### Basics
+0. Welcome and how to use
 1. Right and left sound, >5%
 2. Click in middle, echo to right or left (objects moving around)
 3. 2nd echo coming from right or left, click and 1st echo from center (to teach ignoring second echo/noise)

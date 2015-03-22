@@ -25,7 +25,8 @@
 
 ### Stationary
 5. Distances
-  - Hear 1-10 meter
+  - Hear 1-10 meter in center
+  - Test
 6. Indoor/outdoor
 7. Right wall/left wall
 8. Right opening/left opening

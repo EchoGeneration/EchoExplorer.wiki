@@ -3,12 +3,19 @@
 ## Lessons
 
 ### Basics
-0. Welcome and how to use
-- a
-- b
-1. Right and left sound, >5%
-2. Click in middle, echo to right or left (objects moving around)
-3. 2nd echo coming from right or left, click and 1st echo from center (to teach ignoring second echo/noise)
+1. Welcome and how to use
+  - Purpose
+  - Organization
+1. Right, left, center sound, > 5%
+  - Hear right
+  - Hear left
+  - Hear center
+  - Bunch of steps
+1. Click in middle, echo to right or left or center (objects moving around)
+  - Hear right
+  - Hear left
+  - Hear center
+  - Bunch of steps
 
 ### Movement
 1. Distances: getting closer, moving back
@@ -18,6 +25,7 @@
 
 ### Stationary
 5. Distances
+  - Hear 1-10 meter
 6. Indoor/outdoor
 7. Right wall/left wall
 8. Right opening/left opening

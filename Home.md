@@ -28,11 +28,12 @@ Division of Labor:
 - Creating evaluations (record directions, generate echos, enter into database) (Spencer & Brandon +)
 
 Feedback:
-- Awkward click at end of directions
 - Random ordering of evals
 - Populate content
 - User stats
+- How to add a new lesson
 - Buttons further apart
+- Better echo btn
 - Turn off audio directions
 - Buy structure cable
 - Next back buttons instead of swipe

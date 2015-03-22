@@ -26,3 +26,13 @@ Division of Labor:
 - Database config (Brandon)
 - Creating tutorials (record directions, generate echos, enter into database) (Spencer & Brandon +)
 - Creating evaluations (record directions, generate echos, enter into database) (Spencer & Brandon +)
+
+Feedback:
+- Awkward click at end of directions
+- Random ordering of evals
+- Populate content
+- User stats
+- Buttons further apart
+- Turn off audio directions
+- Buy structure cable
+- Next back buttons instead of swipe

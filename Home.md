@@ -28,12 +28,13 @@ Division of Labor:
 - Creating evaluations (record directions, generate echos, enter into database) (Spencer & Brandon +)
 
 Feedback:
-- Random ordering of evals
-- Populate content
+- (DONE) Random ordering of evals
+- (DONE) Populate content
+- (DONE) Buy structure cable
+- Turn off audio directions (settings)
 - User stats
 - How to add a new lesson
 - Buttons further apart
-- Better echo btn
-- Turn off audio directions
-- Buy structure cable
-- Next back buttons instead of swipe
+- Better echo btn, smaller, same color scheme
+- Next/back buttons instead of swipe (in same activity)
+- Comparison on one page so no swiping

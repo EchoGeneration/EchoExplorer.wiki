@@ -3,15 +3,15 @@
 ## Lessons
 
 ### Basics
-1. Welcome and how to use
+1. (DONE) Welcome and how to use
   - Purpose
   - Organization
-1. Right, left, center sound, > 5%
+1. (DONE) Right, left, center sound, > 5%
   - Hear right
   - Hear left
   - Hear center
   - Bunch of steps
-1. Click in middle, echo to right or left or center (objects moving around)
+1. (DONE) Click in middle, echo to right or left or center (objects moving around)
   - Hear right
   - Hear left
   - Hear center
@@ -24,7 +24,7 @@
 4. Right opening/left opening
 
 ### Stationary
-5. Distances
+5. (DONE) Distances
   - Hear 1-10 meter in center
   - Test
 6. Indoor/outdoor

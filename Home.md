@@ -41,3 +41,5 @@ Feedback:
 - Better echo btn, smaller, same color scheme
 - Next/back buttons instead of swipe (in same activity)
 - Comparison on one page so no swiping, activate as go
+- Eval correct/not not obvious
+- Show 1/N for each step

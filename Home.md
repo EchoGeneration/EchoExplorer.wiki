@@ -32,9 +32,12 @@ Feedback:
 - (DONE) Populate content
 - (DONE) Buy structure cable
 - Turn off audio directions (settings)
+- Movement audio with slider/successive (need audio sequence)
+- The 5 spencer bug - audio needs to stop when move
+- Play echo when user enters app
 - User stats
-- How to add a new lesson
-- Buttons further apart
+- How to add a new lesson on wiki
+- Buttons further apart, scrollable
 - Better echo btn, smaller, same color scheme
 - Next/back buttons instead of swipe (in same activity)
-- Comparison on one page so no swiping
+- Comparison on one page so no swiping, activate as go

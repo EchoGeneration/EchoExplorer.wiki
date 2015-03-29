@@ -31,15 +31,15 @@ Feedback:
 - (DONE) Random ordering of evals
 - (DONE) Populate content
 - (DONE) Buy structure cable
+- User stats
+- Play echo when user enters app
+- Better echo btn, smaller, same color scheme
+- How to add a new lesson on wiki
+- Comparison on one page so no swiping, activate as go
+- Next/back buttons instead of swipe (in same activity)
 - Turn off audio directions (settings)
 - Movement audio with slider/successive (need audio sequence)
 - The 5 spencer bug - audio needs to stop when move
-- Play echo when user enters app
-- User stats
-- How to add a new lesson on wiki
 - Buttons further apart, scrollable
-- Better echo btn, smaller, same color scheme
-- Next/back buttons instead of swipe (in same activity)
-- Comparison on one page so no swiping, activate as go
 - Eval correct/not not obvious
 - Show 1/N for each step

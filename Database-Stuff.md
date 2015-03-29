@@ -1,8 +1,8 @@
 # Database
 ## User Data
-- Scores
-- Levels completed
-- Evaluation accuracy
+- Lessons completed
+- Evaluation accuracy (with timestamp)
+- High accuracy on evals
 - Game stats
 
 ## Tutorials

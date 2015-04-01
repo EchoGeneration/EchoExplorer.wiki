@@ -49,4 +49,4 @@ Feedback:
 - Lesson descriptions
 - Video -> send screen pics before video
 - Screen capture images
-- Combo angle and distance
+- Combo angle and distance lesson

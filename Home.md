@@ -31,16 +31,22 @@ Feedback:
 - (DONE) Random ordering of evals
 - (DONE) Populate content
 - (DONE) Buy structure cable
-- User stats
 - (DONE) Play echo when user enters app
 - (DONE) Better echo btn, smaller, same color scheme
-- How to add a new lesson on wiki
-- Comparison on one page so no swiping, activate as go
 - (DONE) Next/back buttons instead of swipe (in same activity)
 - (DONE) Turn off audio directions (settings)
+- *The 5 spencer bug - audio needs to stop when move
+- User stats: web app, store in db locally
+- How to add a new lesson on wiki
+- Comparison on one page so no swiping, activate as go
 - Movement audio with slider/successive (need audio sequence)
-- The 5 spencer bug - audio needs to stop when move
 - Buttons further apart, scrollable
 - Eval correct/not not obvious
 - Show 1/N for each step
 - Move eval and tut to fragments with lesson main activity
+
+# TODO for Google Proposal
+- Lesson descriptions
+- Video -> send screen pics before video
+- Screen capture images
+- Combo angle and distance

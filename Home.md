@@ -50,3 +50,4 @@ Feedback:
 - Video -> send screen pics before video
 - Screen capture images
 - Combo angle and distance lesson
+- Poster: Spell check, structure sensor

@@ -44,10 +44,11 @@ Feedback:
 - Eval correct/not not obvious
 - Show 1/N for each step
 - Move eval and tut to fragments with lesson main activity
+- Scrollable lessons page
 
 # TODO for Google Proposal
-- Lesson descriptions
+- (DONE) Lesson descriptions
 - Video -> send screen pics before video
 - Screen capture images
-- Combo angle and distance lesson
+- (DONE) Combo angle and distance lesson
 - Poster: Spell check, structure sensor

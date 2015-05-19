@@ -33,10 +33,10 @@
     * Timestamp
     * Response
     * Other Data
-    ++ Simpler to do
-    -- Will take up a lot more space
+    * __Advantages:__ Simpler to do
+    * __Disadvantages:__ Will take up a lot more space
 2. Store on a per-tutorial basis (aggregate statistics over time)
     * Response
     * Number of Times Response is Selected
-    ++ More efficient, much less storage
-    -- Many more potential concurrency issues, more difficult to do, this format can be calculated via database queries with option 1.
+    * __Advantages:__ More efficient, much less storage
+    * __Disdvantages:__ Many more potential concurrency issues, more difficult to do, this format can be calculated via database queries with option 1.

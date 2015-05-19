@@ -12,7 +12,7 @@
 
 ### Overview ###
 
-    1. The user enters a response into some evaluation. The evaluation activity generates some "event" (likely a function call) to collect data, providing the needed information.
+    The user enters a response into some evaluation. The evaluation activity generates some "event" (likely a function call) to collect data, providing the needed information.
     2. This causes a write to both the local and delta databases.
     3. Periodically, the synchronization activity runs. It reads from the delta database until it is empty. It pushes all of the entries into the delta database to the global database server, adding to that database.
     4. The synchronization activity waits for some sort of confirmation from the server, then deletes the entry in the delta database. The next entry from the database is read, then the process repeats.

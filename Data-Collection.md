@@ -21,7 +21,7 @@
 ## Response Data Format
 * Anonymizing ID
     * Device Number?
-    * Timestamp of Application Download
+    * Timestamp of Application Download?
     * MAC Address?
 * Timestamp (of User Response)
 * Lesson ID

@@ -6,5 +6,11 @@ Objectives of Online Echo Generation:
 Basic API:
 - `generateEcho(float distance, float angle, float gain=1.0) -> (float[] left_channel, float[] right_channel)`
   - Generates an echo that reflects at the given `distance` and `angle`, amplifying the returning sound by `gain`
-- `generateEcho(float time, float angle, float gain=1.0) -> (float[] left_channel, float[] right_channel)`
-  - Generates an echo with a delay of `time`, that reflects at the given `angle`, amplifying the returning sound by `gain`.
+
+Optimizations:
+1. Caching
+  - Cache recent values of generated echos to get better performance
+  - E.g. Cache last n values.
+2. Optimal Changes
+  - Scan over the recent echos, and see if you can modify one of them in a minimal way, without needing to generate whole new echo.
+  - E.g. If you generated a 3m echo, generating a 4m echo would simple involve adding in zeros corresponding to a 1m delay in the echo.
